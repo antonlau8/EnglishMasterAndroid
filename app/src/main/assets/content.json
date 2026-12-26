@@ -1,0 +1,1808 @@
+{
+  "words": [
+    {
+      "en": "hello",
+      "ru": "привет",
+      "example": "Hello, Anna!",
+      "exampleRu": "Привет, Анна!"
+    },
+    {
+      "en": "goodbye",
+      "ru": "до свидания",
+      "example": "Goodbye, see you tomorrow.",
+      "exampleRu": "До свидания, до завтра."
+    },
+    {
+      "en": "please",
+      "ru": "пожалуйста",
+      "example": "Please, help me.",
+      "exampleRu": "Пожалуйста, помогите мне."
+    },
+    {
+      "en": "thanks",
+      "ru": "спасибо",
+      "example": "Thanks for your help.",
+      "exampleRu": "Спасибо за помощь."
+    },
+    {
+      "en": "yes",
+      "ru": "да",
+      "example": "Yes, I understand.",
+      "exampleRu": "Да, я понимаю."
+    },
+    {
+      "en": "no",
+      "ru": "нет",
+      "example": "No, thank you.",
+      "exampleRu": "Нет, спасибо."
+    },
+    {
+      "en": "sorry",
+      "ru": "извините; прости",
+      "example": "Sorry, I am late.",
+      "exampleRu": "Извините, я опоздал."
+    },
+    {
+      "en": "excuse me",
+      "ru": "простите",
+      "example": "Excuse me, where is the station?",
+      "exampleRu": "Простите, где станция?"
+    },
+    {
+      "en": "name",
+      "ru": "имя",
+      "example": "My name is Alex.",
+      "exampleRu": "Меня зовут Алекс."
+    },
+    {
+      "en": "friend",
+      "ru": "друг",
+      "example": "She is my friend.",
+      "exampleRu": "Она моя подруга."
+    },
+    {
+      "en": "family",
+      "ru": "семья",
+      "example": "My family is big.",
+      "exampleRu": "Моя семья большая."
+    },
+    {
+      "en": "mother",
+      "ru": "мама",
+      "example": "My mother is at home.",
+      "exampleRu": "Моя мама дома."
+    },
+    {
+      "en": "father",
+      "ru": "папа",
+      "example": "My father works here.",
+      "exampleRu": "Мой папа работает здесь."
+    },
+    {
+      "en": "child",
+      "ru": "ребёнок",
+      "example": "The child is happy.",
+      "exampleRu": "Ребёнок счастлив."
+    },
+    {
+      "en": "man",
+      "ru": "мужчина",
+      "example": "That man is tall.",
+      "exampleRu": "Тот мужчина высокий."
+    },
+    {
+      "en": "woman",
+      "ru": "женщина",
+      "example": "The woman is kind.",
+      "exampleRu": "Эта женщина добрая."
+    },
+    {
+      "en": "people",
+      "ru": "люди",
+      "example": "People are waiting.",
+      "exampleRu": "Люди ждут."
+    },
+    {
+      "en": "house",
+      "ru": "дом",
+      "example": "This is my house.",
+      "exampleRu": "Это мой дом."
+    },
+    {
+      "en": "home",
+      "ru": "дом; домой",
+      "example": "I am going home.",
+      "exampleRu": "Я иду домой."
+    },
+    {
+      "en": "room",
+      "ru": "комната",
+      "example": "My room is small.",
+      "exampleRu": "Моя комната маленькая."
+    },
+    {
+      "en": "door",
+      "ru": "дверь",
+      "example": "Open the door, please.",
+      "exampleRu": "Откройте дверь, пожалуйста."
+    },
+    {
+      "en": "window",
+      "ru": "окно",
+      "example": "Close the window.",
+      "exampleRu": "Закрой окно."
+    },
+    {
+      "en": "water",
+      "ru": "вода",
+      "example": "I need some water.",
+      "exampleRu": "Мне нужна вода."
+    },
+    {
+      "en": "food",
+      "ru": "еда",
+      "example": "The food is good.",
+      "exampleRu": "Еда вкусная."
+    },
+    {
+      "en": "bread",
+      "ru": "хлеб",
+      "example": "I eat bread every day.",
+      "exampleRu": "Я ем хлеб каждый день."
+    },
+    {
+      "en": "coffee",
+      "ru": "кофе",
+      "example": "I drink coffee in the morning.",
+      "exampleRu": "Я пью кофе утром."
+    },
+    {
+      "en": "tea",
+      "ru": "чай",
+      "example": "Would you like tea?",
+      "exampleRu": "Хотите чаю?"
+    },
+    {
+      "en": "milk",
+      "ru": "молоко",
+      "example": "The child drinks milk.",
+      "exampleRu": "Ребёнок пьёт молоко."
+    },
+    {
+      "en": "apple",
+      "ru": "яблоко",
+      "example": "I want an apple.",
+      "exampleRu": "Я хочу яблоко."
+    },
+    {
+      "en": "money",
+      "ru": "деньги",
+      "example": "I need money.",
+      "exampleRu": "Мне нужны деньги."
+    },
+    {
+      "en": "price",
+      "ru": "цена",
+      "example": "What is the price?",
+      "exampleRu": "Какая цена?"
+    },
+    {
+      "en": "shop",
+      "ru": "магазин",
+      "example": "The shop is open.",
+      "exampleRu": "Магазин открыт."
+    },
+    {
+      "en": "street",
+      "ru": "улица",
+      "example": "This street is quiet.",
+      "exampleRu": "Эта улица тихая."
+    },
+    {
+      "en": "city",
+      "ru": "город",
+      "example": "This city is beautiful.",
+      "exampleRu": "Этот город красивый."
+    },
+    {
+      "en": "country",
+      "ru": "страна",
+      "example": "What country are you from?",
+      "exampleRu": "Из какой вы страны?"
+    },
+    {
+      "en": "work",
+      "ru": "работа; работать",
+      "example": "I work every day.",
+      "exampleRu": "Я работаю каждый день."
+    },
+    {
+      "en": "job",
+      "ru": "работа; должность",
+      "example": "I like my job.",
+      "exampleRu": "Мне нравится моя работа."
+    },
+    {
+      "en": "school",
+      "ru": "школа",
+      "example": "The school is near.",
+      "exampleRu": "Школа рядом."
+    },
+    {
+      "en": "book",
+      "ru": "книга",
+      "example": "This book is interesting.",
+      "exampleRu": "Эта книга интересная."
+    },
+    {
+      "en": "phone",
+      "ru": "телефон",
+      "example": "My phone is new.",
+      "exampleRu": "Мой телефон новый."
+    },
+    {
+      "en": "computer",
+      "ru": "компьютер",
+      "example": "The computer is fast.",
+      "exampleRu": "Компьютер быстрый."
+    },
+    {
+      "en": "time",
+      "ru": "время",
+      "example": "What time is it?",
+      "exampleRu": "Который час?"
+    },
+    {
+      "en": "day",
+      "ru": "день",
+      "example": "Have a nice day.",
+      "exampleRu": "Хорошего дня."
+    },
+    {
+      "en": "night",
+      "ru": "ночь",
+      "example": "Good night.",
+      "exampleRu": "Спокойной ночи."
+    },
+    {
+      "en": "morning",
+      "ru": "утро",
+      "example": "Good morning.",
+      "exampleRu": "Доброе утро."
+    },
+    {
+      "en": "today",
+      "ru": "сегодня",
+      "example": "I am busy today.",
+      "exampleRu": "Сегодня я занят."
+    },
+    {
+      "en": "tomorrow",
+      "ru": "завтра",
+      "example": "See you tomorrow.",
+      "exampleRu": "Увидимся завтра."
+    },
+    {
+      "en": "yesterday",
+      "ru": "вчера",
+      "example": "I was here yesterday.",
+      "exampleRu": "Я был здесь вчера."
+    },
+    {
+      "en": "now",
+      "ru": "сейчас",
+      "example": "I am busy now.",
+      "exampleRu": "Я сейчас занят."
+    },
+    {
+      "en": "later",
+      "ru": "позже",
+      "example": "Talk to you later.",
+      "exampleRu": "Поговорим позже."
+    },
+    {
+      "en": "always",
+      "ru": "всегда",
+      "example": "I always drink tea.",
+      "exampleRu": "Я всегда пью чай."
+    },
+    {
+      "en": "never",
+      "ru": "никогда",
+      "example": "Never give up.",
+      "exampleRu": "Никогда не сдавайся."
+    },
+    {
+      "en": "often",
+      "ru": "часто",
+      "example": "I often read.",
+      "exampleRu": "Я часто читаю."
+    },
+    {
+      "en": "sometimes",
+      "ru": "иногда",
+      "example": "Sometimes I walk.",
+      "exampleRu": "Иногда я гуляю."
+    },
+    {
+      "en": "good",
+      "ru": "хороший",
+      "example": "This is a good idea.",
+      "exampleRu": "Это хорошая идея."
+    },
+    {
+      "en": "bad",
+      "ru": "плохой",
+      "example": "The weather is bad.",
+      "exampleRu": "Погода плохая."
+    },
+    {
+      "en": "big",
+      "ru": "большой",
+      "example": "It is a big city.",
+      "exampleRu": "Это большой город."
+    },
+    {
+      "en": "small",
+      "ru": "маленький",
+      "example": "I have a small dog.",
+      "exampleRu": "У меня маленькая собака."
+    },
+    {
+      "en": "new",
+      "ru": "новый",
+      "example": "I have a new phone.",
+      "exampleRu": "У меня новый телефон."
+    },
+    {
+      "en": "old",
+      "ru": "старый",
+      "example": "This building is old.",
+      "exampleRu": "Это здание старое."
+    },
+    {
+      "en": "young",
+      "ru": "молодой",
+      "example": "He is young.",
+      "exampleRu": "Он молодой."
+    },
+    {
+      "en": "beautiful",
+      "ru": "красивый",
+      "example": "What a beautiful day!",
+      "exampleRu": "Какой прекрасный день!"
+    },
+    {
+      "en": "easy",
+      "ru": "лёгкий",
+      "example": "English can be easy.",
+      "exampleRu": "Английский может быть лёгким."
+    },
+    {
+      "en": "difficult",
+      "ru": "трудный",
+      "example": "This question is difficult.",
+      "exampleRu": "Этот вопрос трудный."
+    },
+    {
+      "en": "important",
+      "ru": "важный",
+      "example": "This is important.",
+      "exampleRu": "Это важно."
+    },
+    {
+      "en": "happy",
+      "ru": "счастливый",
+      "example": "I am happy today.",
+      "exampleRu": "Я сегодня счастлив."
+    },
+    {
+      "en": "tired",
+      "ru": "уставший",
+      "example": "I am tired.",
+      "exampleRu": "Я устал."
+    },
+    {
+      "en": "hungry",
+      "ru": "голодный",
+      "example": "I am hungry.",
+      "exampleRu": "Я голоден."
+    },
+    {
+      "en": "thirsty",
+      "ru": "испытывающий жажду",
+      "example": "I am thirsty.",
+      "exampleRu": "Я хочу пить."
+    },
+    {
+      "en": "hot",
+      "ru": "жаркий; горячий",
+      "example": "The coffee is hot.",
+      "exampleRu": "Кофе горячий."
+    },
+    {
+      "en": "cold",
+      "ru": "холодный",
+      "example": "The water is cold.",
+      "exampleRu": "Вода холодная."
+    },
+    {
+      "en": "fast",
+      "ru": "быстрый",
+      "example": "This car is fast.",
+      "exampleRu": "Эта машина быстрая."
+    },
+    {
+      "en": "slow",
+      "ru": "медленный",
+      "example": "Please speak slowly.",
+      "exampleRu": "Пожалуйста, говорите медленно."
+    },
+    {
+      "en": "go",
+      "ru": "идти; ехать",
+      "example": "I go to work.",
+      "exampleRu": "Я иду на работу."
+    },
+    {
+      "en": "come",
+      "ru": "приходить",
+      "example": "Come here, please.",
+      "exampleRu": "Подойди сюда, пожалуйста."
+    },
+    {
+      "en": "want",
+      "ru": "хотеть",
+      "example": "I want to learn English.",
+      "exampleRu": "Я хочу учить английский."
+    },
+    {
+      "en": "need",
+      "ru": "нуждаться; нужно",
+      "example": "I need your help.",
+      "exampleRu": "Мне нужна твоя помощь."
+    },
+    {
+      "en": "like",
+      "ru": "нравиться",
+      "example": "I like music.",
+      "exampleRu": "Мне нравится музыка."
+    },
+    {
+      "en": "love",
+      "ru": "любить",
+      "example": "I love my family.",
+      "exampleRu": "Я люблю свою семью."
+    },
+    {
+      "en": "know",
+      "ru": "знать",
+      "example": "I know the answer.",
+      "exampleRu": "Я знаю ответ."
+    },
+    {
+      "en": "think",
+      "ru": "думать",
+      "example": "I think so.",
+      "exampleRu": "Я так думаю."
+    },
+    {
+      "en": "understand",
+      "ru": "понимать",
+      "example": "I understand you.",
+      "exampleRu": "Я вас понимаю."
+    },
+    {
+      "en": "speak",
+      "ru": "говорить",
+      "example": "Do you speak English?",
+      "exampleRu": "Вы говорите по-английски?"
+    },
+    {
+      "en": "listen",
+      "ru": "слушать",
+      "example": "Listen to me.",
+      "exampleRu": "Послушай меня."
+    },
+    {
+      "en": "hear",
+      "ru": "слышать",
+      "example": "I can hear you.",
+      "exampleRu": "Я тебя слышу."
+    },
+    {
+      "en": "see",
+      "ru": "видеть",
+      "example": "I see a bird.",
+      "exampleRu": "Я вижу птицу."
+    },
+    {
+      "en": "look",
+      "ru": "смотреть",
+      "example": "Look at this.",
+      "exampleRu": "Посмотри на это."
+    },
+    {
+      "en": "watch",
+      "ru": "смотреть; наблюдать",
+      "example": "We watch a film.",
+      "exampleRu": "Мы смотрим фильм."
+    },
+    {
+      "en": "read",
+      "ru": "читать",
+      "example": "I read every day.",
+      "exampleRu": "Я читаю каждый день."
+    },
+    {
+      "en": "write",
+      "ru": "писать",
+      "example": "Write your name.",
+      "exampleRu": "Напиши своё имя."
+    },
+    {
+      "en": "learn",
+      "ru": "учить; изучать",
+      "example": "I learn English.",
+      "exampleRu": "Я изучаю английский."
+    },
+    {
+      "en": "help",
+      "ru": "помогать; помощь",
+      "example": "Can you help me?",
+      "exampleRu": "Ты можешь мне помочь?"
+    },
+    {
+      "en": "make",
+      "ru": "делать; создавать",
+      "example": "I make breakfast.",
+      "exampleRu": "Я готовлю завтрак."
+    },
+    {
+      "en": "take",
+      "ru": "брать",
+      "example": "Take your phone.",
+      "exampleRu": "Возьми свой телефон."
+    },
+    {
+      "en": "give",
+      "ru": "давать",
+      "example": "Give me a minute.",
+      "exampleRu": "Дай мне минуту."
+    },
+    {
+      "en": "find",
+      "ru": "находить",
+      "example": "I cannot find it.",
+      "exampleRu": "Я не могу это найти."
+    },
+    {
+      "en": "buy",
+      "ru": "покупать",
+      "example": "I want to buy this.",
+      "exampleRu": "Я хочу это купить."
+    },
+    {
+      "en": "pay",
+      "ru": "платить",
+      "example": "Can I pay by card?",
+      "exampleRu": "Можно оплатить картой?"
+    },
+    {
+      "en": "eat",
+      "ru": "есть",
+      "example": "Let's eat.",
+      "exampleRu": "Давай поедим."
+    },
+    {
+      "en": "drink",
+      "ru": "пить",
+      "example": "Drink more water.",
+      "exampleRu": "Пей больше воды."
+    }
+  ],
+  "phrases": [
+    {
+      "en": "How are you?",
+      "ru": "Как дела?",
+      "example": "I am fine, thank you.",
+      "exampleRu": "У меня всё хорошо, спасибо."
+    },
+    {
+      "en": "I am fine.",
+      "ru": "У меня всё хорошо.",
+      "example": "I am fine today.",
+      "exampleRu": "Сегодня у меня всё хорошо."
+    },
+    {
+      "en": "What is your name?",
+      "ru": "Как тебя зовут?",
+      "example": "What is your name, please?",
+      "exampleRu": "Как тебя зовут, пожалуйста?"
+    },
+    {
+      "en": "My name is ...",
+      "ru": "Меня зовут ...",
+      "example": "My name is Alex.",
+      "exampleRu": "Меня зовут Алекс."
+    },
+    {
+      "en": "Nice to meet you.",
+      "ru": "Приятно познакомиться.",
+      "example": "Nice to meet you, too.",
+      "exampleRu": "Мне тоже приятно познакомиться."
+    },
+    {
+      "en": "Where are you from?",
+      "ru": "Откуда ты?",
+      "example": "Where are you from originally?",
+      "exampleRu": "Откуда ты родом?"
+    },
+    {
+      "en": "I am from Ukraine.",
+      "ru": "Я из Украины.",
+      "example": "I am from Ukraine, from Kyiv.",
+      "exampleRu": "Я из Украины, из Киева."
+    },
+    {
+      "en": "Where do you live?",
+      "ru": "Где ты живёшь?",
+      "example": "Where do you live now?",
+      "exampleRu": "Где ты сейчас живёшь?"
+    },
+    {
+      "en": "I live in Kyiv.",
+      "ru": "Я живу в Киеве.",
+      "example": "I live in a big city.",
+      "exampleRu": "Я живу в большом городе."
+    },
+    {
+      "en": "How old are you?",
+      "ru": "Сколько тебе лет?",
+      "example": "May I ask how old you are?",
+      "exampleRu": "Можно спросить, сколько тебе лет?"
+    },
+    {
+      "en": "I do not understand.",
+      "ru": "Я не понимаю.",
+      "example": "Sorry, I do not understand.",
+      "exampleRu": "Извините, я не понимаю."
+    },
+    {
+      "en": "I understand.",
+      "ru": "Я понимаю.",
+      "example": "Now I understand.",
+      "exampleRu": "Теперь я понимаю."
+    },
+    {
+      "en": "Could you repeat that?",
+      "ru": "Не могли бы вы повторить?",
+      "example": "Could you repeat that, please?",
+      "exampleRu": "Не могли бы вы повторить, пожалуйста?"
+    },
+    {
+      "en": "Please speak slowly.",
+      "ru": "Пожалуйста, говорите медленно.",
+      "example": "Please speak more slowly.",
+      "exampleRu": "Пожалуйста, говорите медленнее."
+    },
+    {
+      "en": "What does it mean?",
+      "ru": "Что это значит?",
+      "example": "What does this word mean?",
+      "exampleRu": "Что означает это слово?"
+    },
+    {
+      "en": "How do you say this in English?",
+      "ru": "Как это сказать по-английски?",
+      "example": "How do you say this word in English?",
+      "exampleRu": "Как это слово сказать по-английски?"
+    },
+    {
+      "en": "Can you help me?",
+      "ru": "Можете мне помочь?",
+      "example": "Can you help me, please?",
+      "exampleRu": "Не могли бы вы мне помочь?"
+    },
+    {
+      "en": "I need help.",
+      "ru": "Мне нужна помощь.",
+      "example": "I need a little help.",
+      "exampleRu": "Мне нужна небольшая помощь."
+    },
+    {
+      "en": "Thank you very much.",
+      "ru": "Большое спасибо.",
+      "example": "Thank you very much for everything.",
+      "exampleRu": "Большое спасибо за всё."
+    },
+    {
+      "en": "You are welcome.",
+      "ru": "Не за что.",
+      "example": "You are welcome. Have a nice day.",
+      "exampleRu": "Не за что. Хорошего дня."
+    },
+    {
+      "en": "Excuse me.",
+      "ru": "Извините.",
+      "example": "Excuse me, can I ask you something?",
+      "exampleRu": "Извините, можно вас кое о чём спросить?"
+    },
+    {
+      "en": "I am sorry.",
+      "ru": "Мне жаль; извините.",
+      "example": "I am sorry for being late.",
+      "exampleRu": "Извините за опоздание."
+    },
+    {
+      "en": "No problem.",
+      "ru": "Без проблем.",
+      "example": "No problem, I can do that.",
+      "exampleRu": "Без проблем, я могу это сделать."
+    },
+    {
+      "en": "That is okay.",
+      "ru": "Всё в порядке.",
+      "example": "That is okay, do not worry.",
+      "exampleRu": "Всё в порядке, не волнуйтесь."
+    },
+    {
+      "en": "Have a nice day.",
+      "ru": "Хорошего дня.",
+      "example": "Thank you, have a nice day!",
+      "exampleRu": "Спасибо, хорошего дня!"
+    },
+    {
+      "en": "See you later.",
+      "ru": "До скорого.",
+      "example": "See you later at work.",
+      "exampleRu": "До скорого на работе."
+    },
+    {
+      "en": "See you tomorrow.",
+      "ru": "До завтра.",
+      "example": "See you tomorrow morning.",
+      "exampleRu": "Увидимся завтра утром."
+    },
+    {
+      "en": "Good morning.",
+      "ru": "Доброе утро.",
+      "example": "Good morning, everyone.",
+      "exampleRu": "Доброе утро всем."
+    },
+    {
+      "en": "Good afternoon.",
+      "ru": "Добрый день.",
+      "example": "Good afternoon. How can I help?",
+      "exampleRu": "Добрый день. Чем могу помочь?"
+    },
+    {
+      "en": "Good evening.",
+      "ru": "Добрый вечер.",
+      "example": "Good evening, welcome.",
+      "exampleRu": "Добрый вечер, добро пожаловать."
+    },
+    {
+      "en": "Good night.",
+      "ru": "Спокойной ночи.",
+      "example": "Good night, sleep well.",
+      "exampleRu": "Спокойной ночи, хорошо спи."
+    },
+    {
+      "en": "I would like some water.",
+      "ru": "Я бы хотел воды.",
+      "example": "I would like some water, please.",
+      "exampleRu": "Я бы хотел воды, пожалуйста."
+    },
+    {
+      "en": "Can I have the menu?",
+      "ru": "Можно меню?",
+      "example": "Can I have the menu, please?",
+      "exampleRu": "Можно меню, пожалуйста?"
+    },
+    {
+      "en": "How much is it?",
+      "ru": "Сколько это стоит?",
+      "example": "Excuse me, how much is it?",
+      "exampleRu": "Извините, сколько это стоит?"
+    },
+    {
+      "en": "It is too expensive.",
+      "ru": "Это слишком дорого.",
+      "example": "Sorry, it is too expensive for me.",
+      "exampleRu": "Извините, для меня это слишком дорого."
+    },
+    {
+      "en": "Can I pay by card?",
+      "ru": "Можно оплатить картой?",
+      "example": "Can I pay by card or cash?",
+      "exampleRu": "Можно оплатить картой или наличными?"
+    },
+    {
+      "en": "Where is the toilet?",
+      "ru": "Где туалет?",
+      "example": "Excuse me, where is the toilet?",
+      "exampleRu": "Извините, где туалет?"
+    },
+    {
+      "en": "Where is the bus stop?",
+      "ru": "Где автобусная остановка?",
+      "example": "Where is the nearest bus stop?",
+      "exampleRu": "Где ближайшая автобусная остановка?"
+    },
+    {
+      "en": "I need a taxi.",
+      "ru": "Мне нужно такси.",
+      "example": "I need a taxi to the airport.",
+      "exampleRu": "Мне нужно такси до аэропорта."
+    },
+    {
+      "en": "I am lost.",
+      "ru": "Я заблудился.",
+      "example": "I am lost. Can you help me?",
+      "exampleRu": "Я заблудился. Вы можете помочь?"
+    },
+    {
+      "en": "Turn left.",
+      "ru": "Поверните налево.",
+      "example": "Turn left at the next street.",
+      "exampleRu": "На следующей улице поверните налево."
+    },
+    {
+      "en": "Turn right.",
+      "ru": "Поверните направо.",
+      "example": "Turn right after the shop.",
+      "exampleRu": "Поверните направо после магазина."
+    },
+    {
+      "en": "Go straight ahead.",
+      "ru": "Идите прямо.",
+      "example": "Go straight ahead for two minutes.",
+      "exampleRu": "Идите прямо две минуты."
+    },
+    {
+      "en": "I am looking for ...",
+      "ru": "Я ищу ...",
+      "example": "I am looking for this address.",
+      "exampleRu": "Я ищу этот адрес."
+    },
+    {
+      "en": "What time is it?",
+      "ru": "Который час?",
+      "example": "Excuse me, what time is it?",
+      "exampleRu": "Извините, который час?"
+    },
+    {
+      "en": "I am hungry.",
+      "ru": "Я голоден.",
+      "example": "I am hungry. Let's find a cafe.",
+      "exampleRu": "Я голоден. Давай найдём кафе."
+    },
+    {
+      "en": "I am thirsty.",
+      "ru": "Я хочу пить.",
+      "example": "I am thirsty. Can I have water?",
+      "exampleRu": "Я хочу пить. Можно воды?"
+    },
+    {
+      "en": "I am tired.",
+      "ru": "Я устал.",
+      "example": "I am tired after work.",
+      "exampleRu": "Я устал после работы."
+    },
+    {
+      "en": "I am busy right now.",
+      "ru": "Я сейчас занят.",
+      "example": "I am busy right now. Can we talk later?",
+      "exampleRu": "Я сейчас занят. Можем поговорить позже?"
+    },
+    {
+      "en": "I am free today.",
+      "ru": "Я сегодня свободен.",
+      "example": "I am free today after six.",
+      "exampleRu": "Я сегодня свободен после шести."
+    },
+    {
+      "en": "What are you doing?",
+      "ru": "Что ты делаешь?",
+      "example": "What are you doing this evening?",
+      "exampleRu": "Что ты делаешь сегодня вечером?"
+    },
+    {
+      "en": "I am learning English.",
+      "ru": "Я изучаю английский.",
+      "example": "I am learning English every day.",
+      "exampleRu": "Я изучаю английский каждый день."
+    },
+    {
+      "en": "I speak a little English.",
+      "ru": "Я немного говорю по-английски.",
+      "example": "I speak a little English, but I am learning.",
+      "exampleRu": "Я немного говорю по-английски, но учусь."
+    },
+    {
+      "en": "I do not speak English very well.",
+      "ru": "Я не очень хорошо говорю по-английски.",
+      "example": "I do not speak English very well yet.",
+      "exampleRu": "Я пока не очень хорошо говорю по-английски."
+    },
+    {
+      "en": "Could you write it down?",
+      "ru": "Не могли бы вы это записать?",
+      "example": "Could you write your address down?",
+      "exampleRu": "Не могли бы вы записать свой адрес?"
+    },
+    {
+      "en": "Can you show me?",
+      "ru": "Можете мне показать?",
+      "example": "Can you show me on the map?",
+      "exampleRu": "Можете показать мне на карте?"
+    },
+    {
+      "en": "I agree.",
+      "ru": "Я согласен.",
+      "example": "I agree with you.",
+      "exampleRu": "Я с вами согласен."
+    },
+    {
+      "en": "I do not agree.",
+      "ru": "Я не согласен.",
+      "example": "I do not agree with this idea.",
+      "exampleRu": "Я не согласен с этой идеей."
+    },
+    {
+      "en": "I think so.",
+      "ru": "Я так думаю.",
+      "example": "Yes, I think so.",
+      "exampleRu": "Да, я так думаю."
+    },
+    {
+      "en": "I do not think so.",
+      "ru": "Я так не думаю.",
+      "example": "No, I do not think so.",
+      "exampleRu": "Нет, я так не думаю."
+    },
+    {
+      "en": "Maybe.",
+      "ru": "Может быть.",
+      "example": "Maybe we can go tomorrow.",
+      "exampleRu": "Может быть, мы можем пойти завтра."
+    },
+    {
+      "en": "Of course.",
+      "ru": "Конечно.",
+      "example": "Of course, I can help.",
+      "exampleRu": "Конечно, я могу помочь."
+    },
+    {
+      "en": "Not yet.",
+      "ru": "Пока нет.",
+      "example": "Are you ready? Not yet.",
+      "exampleRu": "Ты готов? Пока нет."
+    },
+    {
+      "en": "Just a moment.",
+      "ru": "Одну минуту.",
+      "example": "Just a moment, please.",
+      "exampleRu": "Одну минуту, пожалуйста."
+    },
+    {
+      "en": "Wait a minute.",
+      "ru": "Подожди минуту.",
+      "example": "Wait a minute, I will check.",
+      "exampleRu": "Подожди минуту, я проверю."
+    },
+    {
+      "en": "I will be back.",
+      "ru": "Я вернусь.",
+      "example": "I will be back in five minutes.",
+      "exampleRu": "Я вернусь через пять минут."
+    },
+    {
+      "en": "I have a question.",
+      "ru": "У меня есть вопрос.",
+      "example": "I have a question about this.",
+      "exampleRu": "У меня есть вопрос об этом."
+    },
+    {
+      "en": "I have no idea.",
+      "ru": "Понятия не имею.",
+      "example": "I have no idea where it is.",
+      "exampleRu": "Понятия не имею, где это."
+    },
+    {
+      "en": "It depends.",
+      "ru": "Это зависит.",
+      "example": "It depends on the situation.",
+      "exampleRu": "Это зависит от ситуации."
+    },
+    {
+      "en": "That sounds good.",
+      "ru": "Звучит хорошо.",
+      "example": "That sounds good to me.",
+      "exampleRu": "Мне это подходит."
+    },
+    {
+      "en": "That is a good idea.",
+      "ru": "Это хорошая идея.",
+      "example": "That is a really good idea.",
+      "exampleRu": "Это действительно хорошая идея."
+    },
+    {
+      "en": "I like it.",
+      "ru": "Мне это нравится.",
+      "example": "I really like this place.",
+      "exampleRu": "Мне очень нравится это место."
+    },
+    {
+      "en": "I do not like it.",
+      "ru": "Мне это не нравится.",
+      "example": "I do not like this weather.",
+      "exampleRu": "Мне не нравится такая погода."
+    },
+    {
+      "en": "I am ready.",
+      "ru": "Я готов.",
+      "example": "I am ready to start.",
+      "exampleRu": "Я готов начать."
+    },
+    {
+      "en": "Let's go.",
+      "ru": "Пойдём.",
+      "example": "It is late. Let's go.",
+      "exampleRu": "Уже поздно. Пойдём."
+    },
+    {
+      "en": "Let's try.",
+      "ru": "Давай попробуем.",
+      "example": "Let's try one more time.",
+      "exampleRu": "Давай попробуем ещё раз."
+    },
+    {
+      "en": "Be careful.",
+      "ru": "Будь осторожен.",
+      "example": "Be careful when you cross the road.",
+      "exampleRu": "Будь осторожен, переходя дорогу."
+    },
+    {
+      "en": "Do not worry.",
+      "ru": "Не волнуйся.",
+      "example": "Do not worry, everything is fine.",
+      "exampleRu": "Не волнуйся, всё хорошо."
+    },
+    {
+      "en": "Take care.",
+      "ru": "Береги себя.",
+      "example": "Take care and see you soon.",
+      "exampleRu": "Береги себя, до скорого."
+    },
+    {
+      "en": "Good luck!",
+      "ru": "Удачи!",
+      "example": "Good luck with your new job!",
+      "exampleRu": "Удачи на новой работе!"
+    },
+    {
+      "en": "Congratulations!",
+      "ru": "Поздравляю!",
+      "example": "Congratulations on your success!",
+      "exampleRu": "Поздравляю с успехом!"
+    },
+    {
+      "en": "Happy birthday!",
+      "ru": "С днём рождения!",
+      "example": "Happy birthday! Have a great day.",
+      "exampleRu": "С днём рождения! Отличного дня."
+    },
+    {
+      "en": "I feel better.",
+      "ru": "Я чувствую себя лучше.",
+      "example": "I feel better today.",
+      "exampleRu": "Сегодня я чувствую себя лучше."
+    },
+    {
+      "en": "I do not feel well.",
+      "ru": "Я плохо себя чувствую.",
+      "example": "I do not feel well today.",
+      "exampleRu": "Сегодня я плохо себя чувствую."
+    },
+    {
+      "en": "Call me, please.",
+      "ru": "Позвони мне, пожалуйста.",
+      "example": "Call me when you are free.",
+      "exampleRu": "Позвони мне, когда освободишься."
+    },
+    {
+      "en": "Send me a message.",
+      "ru": "Напиши мне сообщение.",
+      "example": "Send me a message later.",
+      "exampleRu": "Напиши мне позже."
+    },
+    {
+      "en": "What happened?",
+      "ru": "Что случилось?",
+      "example": "What happened here?",
+      "exampleRu": "Что здесь случилось?"
+    },
+    {
+      "en": "Everything is fine.",
+      "ru": "Всё хорошо.",
+      "example": "Do not worry, everything is fine.",
+      "exampleRu": "Не волнуйся, всё хорошо."
+    },
+    {
+      "en": "I am on my way.",
+      "ru": "Я уже в пути.",
+      "example": "I am on my way, see you soon.",
+      "exampleRu": "Я уже в пути, скоро увидимся."
+    },
+    {
+      "en": "I will think about it.",
+      "ru": "Я подумаю об этом.",
+      "example": "Thank you. I will think about it.",
+      "exampleRu": "Спасибо. Я подумаю об этом."
+    },
+    {
+      "en": "I am not sure.",
+      "ru": "Я не уверен.",
+      "example": "I am not sure about the answer.",
+      "exampleRu": "Я не уверен в ответе."
+    },
+    {
+      "en": "It is up to you.",
+      "ru": "Решать тебе.",
+      "example": "We can go now or later. It is up to you.",
+      "exampleRu": "Можем пойти сейчас или позже. Решать тебе."
+    },
+    {
+      "en": "Have a good weekend.",
+      "ru": "Хороших выходных.",
+      "example": "Have a good weekend. See you Monday.",
+      "exampleRu": "Хороших выходных. До понедельника."
+    },
+    {
+      "en": "Could you help me, please?",
+      "ru": "Не могли бы вы мне помочь?",
+      "example": "Could you help me, please? I am new here.",
+      "exampleRu": "Не могли бы вы мне помочь? Я здесь впервые."
+    },
+    {
+      "en": "I am looking for a hotel.",
+      "ru": "Я ищу гостиницу.",
+      "example": "I am looking for a hotel near the centre.",
+      "exampleRu": "Я ищу гостиницу недалеко от центра."
+    },
+    {
+      "en": "Can you call me back?",
+      "ru": "Можете мне перезвонить?",
+      "example": "Can you call me back this evening?",
+      "exampleRu": "Можете мне перезвонить сегодня вечером?"
+    },
+    {
+      "en": "I have to go.",
+      "ru": "Мне пора идти.",
+      "example": "It is getting late. I have to go.",
+      "exampleRu": "Уже поздно. Мне пора идти."
+    },
+    {
+      "en": "What do you recommend?",
+      "ru": "Что вы рекомендуете?",
+      "example": "What do you recommend for dinner?",
+      "exampleRu": "Что вы рекомендуете на ужин?"
+    },
+    {
+      "en": "Could I get a receipt?",
+      "ru": "Можно получить чек?",
+      "example": "Could I get a receipt, please?",
+      "exampleRu": "Можно получить чек, пожалуйста?"
+    },
+    {
+      "en": "I will be there soon.",
+      "ru": "Я скоро буду там.",
+      "example": "I will be there soon. Please wait.",
+      "exampleRu": "Я скоро буду там. Пожалуйста, подождите."
+    }
+  ],
+  "it": [
+    {
+      "en": "algorithm",
+      "ru": "алгоритм",
+      "example": "The algorithm sorts the data.",
+      "exampleRu": "Алгоритм сортирует данные."
+    },
+    {
+      "en": "application",
+      "ru": "приложение",
+      "example": "The application is easy to use.",
+      "exampleRu": "Приложением легко пользоваться."
+    },
+    {
+      "en": "array",
+      "ru": "массив",
+      "example": "The array contains ten values.",
+      "exampleRu": "Массив содержит десять значений."
+    },
+    {
+      "en": "backend",
+      "ru": "серверная часть",
+      "example": "I work on the backend.",
+      "exampleRu": "Я работаю над серверной частью."
+    },
+    {
+      "en": "bandwidth",
+      "ru": "пропускная способность",
+      "example": "The connection has limited bandwidth.",
+      "exampleRu": "У соединения ограниченная пропускная способность."
+    },
+    {
+      "en": "bug",
+      "ru": "ошибка в программе",
+      "example": "We found a bug in the code.",
+      "exampleRu": "Мы нашли ошибку в коде."
+    },
+    {
+      "en": "build",
+      "ru": "сборка; собирать",
+      "example": "The build failed.",
+      "exampleRu": "Сборка завершилась ошибкой."
+    },
+    {
+      "en": "cache",
+      "ru": "кэш",
+      "example": "Clear the browser cache.",
+      "exampleRu": "Очистите кэш браузера."
+    },
+    {
+      "en": "cloud",
+      "ru": "облако",
+      "example": "The files are stored in the cloud.",
+      "exampleRu": "Файлы хранятся в облаке."
+    },
+    {
+      "en": "code",
+      "ru": "код",
+      "example": "Please review the code.",
+      "exampleRu": "Пожалуйста, проверьте код."
+    },
+    {
+      "en": "commit",
+      "ru": "коммит; фиксировать изменения",
+      "example": "I made a new commit.",
+      "exampleRu": "Я создал новый коммит."
+    },
+    {
+      "en": "compiler",
+      "ru": "компилятор",
+      "example": "The compiler reports an error.",
+      "exampleRu": "Компилятор сообщает об ошибке."
+    },
+    {
+      "en": "component",
+      "ru": "компонент",
+      "example": "This component is reusable.",
+      "exampleRu": "Этот компонент можно использовать повторно."
+    },
+    {
+      "en": "configuration",
+      "ru": "конфигурация",
+      "example": "Check the configuration file.",
+      "exampleRu": "Проверьте файл конфигурации."
+    },
+    {
+      "en": "database",
+      "ru": "база данных",
+      "example": "The database is offline.",
+      "exampleRu": "База данных недоступна."
+    },
+    {
+      "en": "debug",
+      "ru": "отлаживать",
+      "example": "We need to debug this issue.",
+      "exampleRu": "Нам нужно отладить эту проблему."
+    },
+    {
+      "en": "deployment",
+      "ru": "развёртывание",
+      "example": "Deployment starts at midnight.",
+      "exampleRu": "Развёртывание начинается в полночь."
+    },
+    {
+      "en": "developer",
+      "ru": "разработчик",
+      "example": "The developer fixed the issue.",
+      "exampleRu": "Разработчик исправил проблему."
+    },
+    {
+      "en": "development",
+      "ru": "разработка",
+      "example": "Software development takes time.",
+      "exampleRu": "Разработка ПО требует времени."
+    },
+    {
+      "en": "device",
+      "ru": "устройство",
+      "example": "Connect the device to your PC.",
+      "exampleRu": "Подключите устройство к компьютеру."
+    },
+    {
+      "en": "documentation",
+      "ru": "документация",
+      "example": "Read the documentation first.",
+      "exampleRu": "Сначала прочитайте документацию."
+    },
+    {
+      "en": "domain",
+      "ru": "домен",
+      "example": "The domain name is available.",
+      "exampleRu": "Доменное имя свободно."
+    },
+    {
+      "en": "download",
+      "ru": "скачивать; загрузка",
+      "example": "Download the latest version.",
+      "exampleRu": "Скачайте последнюю версию."
+    },
+    {
+      "en": "endpoint",
+      "ru": "конечная точка API",
+      "example": "This endpoint returns JSON.",
+      "exampleRu": "Эта конечная точка возвращает JSON."
+    },
+    {
+      "en": "error",
+      "ru": "ошибка",
+      "example": "An error occurred.",
+      "exampleRu": "Произошла ошибка."
+    },
+    {
+      "en": "feature",
+      "ru": "функция; возможность",
+      "example": "This feature is useful.",
+      "exampleRu": "Эта функция полезна."
+    },
+    {
+      "en": "framework",
+      "ru": "фреймворк",
+      "example": "We use a web framework.",
+      "exampleRu": "Мы используем веб-фреймворк."
+    },
+    {
+      "en": "frontend",
+      "ru": "клиентская часть",
+      "example": "She is a frontend developer.",
+      "exampleRu": "Она frontend-разработчик."
+    },
+    {
+      "en": "function",
+      "ru": "функция",
+      "example": "Call this function.",
+      "exampleRu": "Вызовите эту функцию."
+    },
+    {
+      "en": "git",
+      "ru": "система контроля версий Git",
+      "example": "We use Git every day.",
+      "exampleRu": "Мы используем Git каждый день."
+    },
+    {
+      "en": "hardware",
+      "ru": "аппаратное обеспечение",
+      "example": "The hardware is outdated.",
+      "exampleRu": "Оборудование устарело."
+    },
+    {
+      "en": "hosting",
+      "ru": "хостинг",
+      "example": "The hosting plan is cheap.",
+      "exampleRu": "Тариф хостинга недорогой."
+    },
+    {
+      "en": "interface",
+      "ru": "интерфейс",
+      "example": "The interface is intuitive.",
+      "exampleRu": "Интерфейс интуитивно понятен."
+    },
+    {
+      "en": "issue",
+      "ru": "задача; проблема",
+      "example": "I created an issue.",
+      "exampleRu": "Я создал задачу."
+    },
+    {
+      "en": "library",
+      "ru": "библиотека",
+      "example": "Install this library.",
+      "exampleRu": "Установите эту библиотеку."
+    },
+    {
+      "en": "log",
+      "ru": "журнал; лог",
+      "example": "Check the application logs.",
+      "exampleRu": "Проверьте журналы приложения."
+    },
+    {
+      "en": "merge",
+      "ru": "сливать изменения",
+      "example": "Merge the branch into main.",
+      "exampleRu": "Слейте ветку с main."
+    },
+    {
+      "en": "method",
+      "ru": "метод",
+      "example": "This method returns a string.",
+      "exampleRu": "Этот метод возвращает строку."
+    },
+    {
+      "en": "middleware",
+      "ru": "промежуточное ПО",
+      "example": "The middleware checks authentication.",
+      "exampleRu": "Middleware проверяет аутентификацию."
+    },
+    {
+      "en": "network",
+      "ru": "сеть",
+      "example": "The network is unstable.",
+      "exampleRu": "Сеть нестабильна."
+    },
+    {
+      "en": "node",
+      "ru": "узел",
+      "example": "Each node stores data.",
+      "exampleRu": "Каждый узел хранит данные."
+    },
+    {
+      "en": "object",
+      "ru": "объект",
+      "example": "Create a new object.",
+      "exampleRu": "Создайте новый объект."
+    },
+    {
+      "en": "open source",
+      "ru": "открытый исходный код",
+      "example": "This is an open-source project.",
+      "exampleRu": "Это проект с открытым исходным кодом."
+    },
+    {
+      "en": "optimization",
+      "ru": "оптимизация",
+      "example": "We need performance optimization.",
+      "exampleRu": "Нам нужна оптимизация производительности."
+    },
+    {
+      "en": "output",
+      "ru": "выходные данные",
+      "example": "The output is incorrect.",
+      "exampleRu": "Выходные данные неверны."
+    },
+    {
+      "en": "parameter",
+      "ru": "параметр",
+      "example": "Change the parameter value.",
+      "exampleRu": "Измените значение параметра."
+    },
+    {
+      "en": "patch",
+      "ru": "патч; исправление",
+      "example": "Apply the security patch.",
+      "exampleRu": "Установите исправление безопасности."
+    },
+    {
+      "en": "payload",
+      "ru": "полезная нагрузка",
+      "example": "The payload contains user data.",
+      "exampleRu": "Полезная нагрузка содержит данные пользователя."
+    },
+    {
+      "en": "performance",
+      "ru": "производительность",
+      "example": "Performance has improved.",
+      "exampleRu": "Производительность улучшилась."
+    },
+    {
+      "en": "permission",
+      "ru": "разрешение; права",
+      "example": "The app needs permission.",
+      "exampleRu": "Приложению нужно разрешение."
+    },
+    {
+      "en": "pipeline",
+      "ru": "конвейер",
+      "example": "The CI pipeline passed.",
+      "exampleRu": "Конвейер CI прошёл успешно."
+    },
+    {
+      "en": "platform",
+      "ru": "платформа",
+      "example": "The platform supports Android.",
+      "exampleRu": "Платформа поддерживает Android."
+    },
+    {
+      "en": "plugin",
+      "ru": "плагин",
+      "example": "Install the required plugin.",
+      "exampleRu": "Установите необходимый плагин."
+    },
+    {
+      "en": "process",
+      "ru": "процесс",
+      "example": "The process is running.",
+      "exampleRu": "Процесс выполняется."
+    },
+    {
+      "en": "production",
+      "ru": "продакшен; рабочая среда",
+      "example": "Do not test in production.",
+      "exampleRu": "Не тестируйте в рабочей среде."
+    },
+    {
+      "en": "project",
+      "ru": "проект",
+      "example": "Create a new project.",
+      "exampleRu": "Создайте новый проект."
+    },
+    {
+      "en": "query",
+      "ru": "запрос",
+      "example": "The query is too slow.",
+      "exampleRu": "Запрос слишком медленный."
+    },
+    {
+      "en": "repository",
+      "ru": "репозиторий",
+      "example": "Clone the repository.",
+      "exampleRu": "Клонируйте репозиторий."
+    },
+    {
+      "en": "request",
+      "ru": "запрос",
+      "example": "The server received a request.",
+      "exampleRu": "Сервер получил запрос."
+    },
+    {
+      "en": "response",
+      "ru": "ответ",
+      "example": "The API returned a response.",
+      "exampleRu": "API вернул ответ."
+    },
+    {
+      "en": "runtime",
+      "ru": "среда выполнения",
+      "example": "The runtime detected an error.",
+      "exampleRu": "Среда выполнения обнаружила ошибку."
+    },
+    {
+      "en": "script",
+      "ru": "скрипт",
+      "example": "Run the script again.",
+      "exampleRu": "Запустите скрипт ещё раз."
+    },
+    {
+      "en": "server",
+      "ru": "сервер",
+      "example": "The server is down.",
+      "exampleRu": "Сервер не работает."
+    },
+    {
+      "en": "service",
+      "ru": "служба; сервис",
+      "example": "Restart the service.",
+      "exampleRu": "Перезапустите службу."
+    },
+    {
+      "en": "software",
+      "ru": "программное обеспечение",
+      "example": "The software is up to date.",
+      "exampleRu": "Программное обеспечение обновлено."
+    },
+    {
+      "en": "source code",
+      "ru": "исходный код",
+      "example": "The source code is public.",
+      "exampleRu": "Исходный код открыт."
+    },
+    {
+      "en": "stack",
+      "ru": "стек",
+      "example": "This is our technology stack.",
+      "exampleRu": "Это наш технологический стек."
+    },
+    {
+      "en": "syntax",
+      "ru": "синтаксис",
+      "example": "There is a syntax error.",
+      "exampleRu": "Здесь синтаксическая ошибка."
+    },
+    {
+      "en": "terminal",
+      "ru": "терминал",
+      "example": "Open the terminal.",
+      "exampleRu": "Откройте терминал."
+    },
+    {
+      "en": "test case",
+      "ru": "тестовый сценарий",
+      "example": "Add another test case.",
+      "exampleRu": "Добавьте ещё один тестовый сценарий."
+    },
+    {
+      "en": "testing",
+      "ru": "тестирование",
+      "example": "Testing takes time.",
+      "exampleRu": "Тестирование требует времени."
+    },
+    {
+      "en": "thread",
+      "ru": "поток",
+      "example": "The app created a new thread.",
+      "exampleRu": "Приложение создало новый поток."
+    },
+    {
+      "en": "token",
+      "ru": "токен",
+      "example": "The token has expired.",
+      "exampleRu": "Срок действия токена истёк."
+    },
+    {
+      "en": "troubleshooting",
+      "ru": "поиск и устранение неисправностей",
+      "example": "Start troubleshooting the network.",
+      "exampleRu": "Начните искать причину сетевой проблемы."
+    },
+    {
+      "en": "update",
+      "ru": "обновление; обновлять",
+      "example": "Install the latest update.",
+      "exampleRu": "Установите последнее обновление."
+    },
+    {
+      "en": "upgrade",
+      "ru": "обновление версии",
+      "example": "The upgrade fixed the problem.",
+      "exampleRu": "Обновление версии решило проблему."
+    },
+    {
+      "en": "upload",
+      "ru": "загружать на сервер",
+      "example": "Upload the file to the server.",
+      "exampleRu": "Загрузите файл на сервер."
+    },
+    {
+      "en": "user",
+      "ru": "пользователь",
+      "example": "The user logged in.",
+      "exampleRu": "Пользователь вошёл в систему."
+    },
+    {
+      "en": "variable",
+      "ru": "переменная",
+      "example": "Declare a new variable.",
+      "exampleRu": "Объявите новую переменную."
+    },
+    {
+      "en": "version",
+      "ru": "версия",
+      "example": "Which version do you use?",
+      "exampleRu": "Какую версию вы используете?"
+    },
+    {
+      "en": "virtual machine",
+      "ru": "виртуальная машина",
+      "example": "Run Linux in a virtual machine.",
+      "exampleRu": "Запустите Linux в виртуальной машине."
+    },
+    {
+      "en": "vulnerability",
+      "ru": "уязвимость",
+      "example": "The scan found a vulnerability.",
+      "exampleRu": "Сканирование обнаружило уязвимость."
+    },
+    {
+      "en": "workflow",
+      "ru": "рабочий процесс",
+      "example": "Automate the workflow.",
+      "exampleRu": "Автоматизируйте рабочий процесс."
+    },
+    {
+      "en": "access",
+      "ru": "доступ",
+      "example": "I need access to the server.",
+      "exampleRu": "Мне нужен доступ к серверу."
+    },
+    {
+      "en": "authentication",
+      "ru": "аутентификация",
+      "example": "Authentication is required.",
+      "exampleRu": "Требуется аутентификация."
+    },
+    {
+      "en": "authorization",
+      "ru": "авторизация",
+      "example": "Authorization failed.",
+      "exampleRu": "Авторизация не удалась."
+    },
+    {
+      "en": "API",
+      "ru": "программный интерфейс приложения",
+      "example": "The API is documented.",
+      "exampleRu": "API документирован."
+    },
+    {
+      "en": "architecture",
+      "ru": "архитектура",
+      "example": "The architecture is scalable.",
+      "exampleRu": "Архитектура масштабируема."
+    },
+    {
+      "en": "automation",
+      "ru": "автоматизация",
+      "example": "Automation saves time.",
+      "exampleRu": "Автоматизация экономит время."
+    },
+    {
+      "en": "backup",
+      "ru": "резервная копия",
+      "example": "Create a backup first.",
+      "exampleRu": "Сначала создайте резервную копию."
+    },
+    {
+      "en": "branch",
+      "ru": "ветка",
+      "example": "Create a feature branch.",
+      "exampleRu": "Создайте ветку для функции."
+    },
+    {
+      "en": "certificate",
+      "ru": "сертификат",
+      "example": "The certificate has expired.",
+      "exampleRu": "Срок действия сертификата истёк."
+    },
+    {
+      "en": "client",
+      "ru": "клиент",
+      "example": "The client sent a request.",
+      "exampleRu": "Клиент отправил запрос."
+    },
+    {
+      "en": "database schema",
+      "ru": "схема базы данных",
+      "example": "Update the database schema.",
+      "exampleRu": "Обновите схему базы данных."
+    },
+    {
+      "en": "dependency",
+      "ru": "зависимость",
+      "example": "Install the missing dependency.",
+      "exampleRu": "Установите отсутствующую зависимость."
+    },
+    {
+      "en": "environment",
+      "ru": "окружение; среда",
+      "example": "Set the environment variable.",
+      "exampleRu": "Установите переменную окружения."
+    },
+    {
+      "en": "exception",
+      "ru": "исключение",
+      "example": "Handle this exception.",
+      "exampleRu": "Обработайте это исключение."
+    },
+    {
+      "en": "firewall",
+      "ru": "межсетевой экран",
+      "example": "The firewall blocked the connection.",
+      "exampleRu": "Брандмауэр заблокировал соединение."
+    },
+    {
+      "en": "repository owner",
+      "ru": "владелец репозитория",
+      "example": "Contact the repository owner.",
+      "exampleRu": "Свяжитесь с владельцем репозитория."
+    },
+    {
+      "en": "security",
+      "ru": "безопасность",
+      "example": "Security is our priority.",
+      "exampleRu": "Безопасность — наш приоритет."
+    }
+  ]
+}
